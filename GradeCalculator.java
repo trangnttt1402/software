@@ -1,7 +1,6 @@
 public class GradeCalculator {
 
     public static String classify(double score) {
-
         if (score < 0 || score > 10) {
             return "Invalid";
         }
@@ -20,7 +19,9 @@ public class GradeCalculator {
     }
 
     public static void main(String[] args) {
-        double score = 7.5;
-        System.out.println("Xep loai: " + classify(score));
+
+        for (double i = 0; i <= 10; i += 1.0) {
+            System.out.println(i + " -> " + classify(i));
+        }
     }
 }
